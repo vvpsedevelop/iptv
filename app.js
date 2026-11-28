@@ -117,10 +117,10 @@ function categoryLabel(category) { return CATEGORY_LABELS[category] || CATEGORY_
 function inferCountry(entry) {
   const id = String(entry.tvgId || "").toLowerCase();
   const group = String(entry.group || "").toLowerCase();
-  const title = String(entry.name || "");
-  if (id.endsWith(".ru") || /russia|росси|russian|россия/.test(group)) return "RU";
-  if (id.endsWith(".az") || /azerbaijan|azərbaycan|азербайдж|azerbaijani/.test(group)) return "AZ";
-  if (/[\u0400-\u04ff]/.test(title)) return "RU";
+  const attrs = entry.attrs || {};
+  const explicit = String(attrs["tvg-country"] || attrs["country"] || attrs["country-code"] || "").trim().toLowerCase();
+  if (id.endsWith(".ru") || /^(ru|russia|россия|россия)$/.test(explicit) || /russia|росси|russian/.test(group)) return "RU";
+  if (id.endsWith(".az") || /^(az|azerbaijan|azerbaijan|азербайджан)$/.test(explicit) || /azerbaijan|azərbaycan|азербайдж|azerbaijani/.test(group)) return "AZ";
   return "OTHER";
 }
 function streamKey(item) {
@@ -129,29 +129,32 @@ function streamKey(item) {
 function getDirectory() {
   const map = new Map();
   for (const item of state.catalogue) {
+    if (!item || !["RU","AZ"].includes(item.country)) continue;
     const channel = {...item, streams: [], logo: state.logos.get(item.id)?.url || "", source: "catalogue"};
     map.set(item.id.toLowerCase(), channel);
   }
   for (const entry of state.imported) {
     const id = String(entry.tvgId || "").toLowerCase();
+    const detectedCountry = inferCountry(entry);
     let match = id ? map.get(id) : null;
-    if (!match) {
+    if (match && detectedCountry !== "OTHER" && match.country !== detectedCountry) match = null;
+    if (!match && detectedCountry !== "OTHER") {
       const nameKey = normalize(entry.name);
-      match = [...map.values()].find(c => normalize(c.name) === nameKey || (c.alt_names || []).some(a => normalize(a) === nameKey));
+      match = [...map.values()].find(c => c.country === detectedCountry &&
+        (normalize(c.name) === nameKey || (c.alt_names || []).some(a => normalize(a) === nameKey)));
     }
-    if (!match) {
-      const country = entry.country || inferCountry(entry);
-      if (country === "OTHER") continue;
+    if (!match && ["RU","AZ"].includes(detectedCountry)) {
       const syntheticId = id || normalize(entry.name);
-      match = {id: syntheticId, name: entry.name, alt_names: [], country, categories: [],
+      match = {id: syntheticId, name: entry.name, alt_names: [], country: detectedCountry, categories: [],
         website:"", streams:[], logo:entry.logo || "", source:"playlist"};
       map.set(syntheticId, match);
     }
+    if (!match) continue;
     match.streams.push(entry);
     if (entry.logo) match.logo = entry.logo;
     if (entry.category) match.category = entry.category;
   }
-  return [...map.values()].map(c => ({
+  return [...map.values()].filter(c => ["RU","AZ"].includes(c.country)).map(c => ({
     ...c,
     displayName: displayName(c),
     category: c.category || mapCategory(c.categories || []),
