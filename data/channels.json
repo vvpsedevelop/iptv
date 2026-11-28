@@ -31,7 +31,7 @@
     "name": "Россия Культура",
     "country": "RU",
     "categories": [
-      "culture"
+      "general"
     ],
     "website": "https://smotrim.ru/"
   },
@@ -328,7 +328,7 @@
     "name": "Mədəniyyət TV",
     "country": "AZ",
     "categories": [
-      "culture"
+      "general"
     ],
     "website": "https://aztv.az/"
   },
