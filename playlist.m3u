@@ -69,3 +69,12 @@ https://xezer.tvstream.az/hls/stream/main_stream.m3u8
 https://lives.atv.az:5443/KANAL-S/streams/kanals.m3u8
 #EXTINF:-1 tvg-id="APATV.az" tvg-country="AZ" group-title="Азербайджан | Новости",APA TV
 http://stream.apa.tv/apastream/index.m3u8
+
+# --- РОССИЯ: КИНО И СЕРИАЛЫ (БЕСПЛАТНЫЕ ОФИЦИАЛЬНЫЕ ЭФИРЫ) ---
+# Потоки опубликованы в открытом списке Free-TV/IPTV как бесплатные эфиры Смотрим.
+#EXTINF:-1 tvg-country="RU" group-title="Россия | Кино и сериалы",Смотрим: Мелодрамы
+https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-02.smil/playlist.m3u8
+#EXTINF:-1 tvg-country="RU" group-title="Россия | Кино и сериалы",Смотрим: Тайны
+https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-07.smil/playlist.m3u8
+#EXTINF:-1 tvg-country="RU" group-title="Россия | Кино и сериалы",Смотрим: Честный детектив
+https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-01.smil/playlist.m3u8
