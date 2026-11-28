@@ -1,0 +1,71 @@
+#EXTM3U
+
+# --- РОССИЯ: ОСНОВНЫЕ ---
+#EXTINF:-1 tvg-id="ChannelOne.ru@SD" tvg-country="RU" group-title="Россия | Общие",Первый канал
+https://stream8.cinerama.uz/1214/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru@SD" tvg-country="RU" group-title="Россия | Общие",Россия 1
+https://stream8.cinerama.uz/1020/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="RussiaK.ru@SD" tvg-country="RU" group-title="Россия | Общие",Россия Культура
+https://stream8.cinerama.uz/1048/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="NTV.ru@SD" tvg-country="RU" group-title="Россия | Общие",НТВ
+https://stream8.cinerama.uz/1023/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="TNT.ru@SD" tvg-country="RU" group-title="Россия | Развлечения",ТНТ
+http://s7.merlive.am/tnthd/index.m3u8
+#EXTINF:-1 tvg-id="RENTV.ru@SD" tvg-country="RU" group-title="Россия | Развлечения",РЕН ТВ
+http://s7.merlive.am/RENTV/index.m3u8
+#EXTINF:-1 tvg-id="Channel5.ru@SD" tvg-country="RU" group-title="Россия | Общие",Пятый канал
+http://31.148.5.241/kanal_5/index.m3u8
+#EXTINF:-1 tvg-id="TV3.ru@SD" tvg-country="RU" group-title="Россия | Развлечения",ТВ-3
+http://s7.merlive.am/TV3International/index.m3u8
+#EXTINF:-1 tvg-id="Friday.ru@SD" tvg-country="RU" group-title="Россия | Развлечения",Пятница!
+https://vod.tuva.ru/friday/index.m3u8
+#EXTINF:-1 tvg-id="Zvezda.ru@SD" tvg-country="RU" group-title="Россия | Общие",Звезда
+https://stream8.cinerama.uz/1050/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="OTR.ru@SD" tvg-country="RU" group-title="Россия | Общие",ОТР
+http://flussonic.linkintel.ru/otr/index.m3u8
+#EXTINF:-1 tvg-id="Domashniy.ru@SD" tvg-country="RU" group-title="Россия | Развлечения",Домашний
+http://31.148.5.241/kanal_14/index.m3u8
+#EXTINF:-1 tvg-id="Carousel.ru@SD" tvg-country="RU" group-title="Россия | Детские",Карусель
+https://stream.smotrim.ru/hls2/karusel/playlist_3.m3u8
+
+# --- РОССИЯ: НОВОСТИ ---
+#EXTINF:-1 tvg-id="Russia24.ru@SD" tvg-country="RU" group-title="Россия | Новости",Россия 24
+https://stream.smotrim.ru/hls2/givc11_hd/playlist_4.m3u8
+#EXTINF:-1 tvg-id="Mir24.ru@SD" tvg-country="RU" group-title="Россия | Новости",МИР 24
+http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mir24_2500/playlist.m3u8
+#EXTINF:-1 tvg-id="TVCentr.ru@SD" tvg-country="RU" group-title="Россия | Новости",ТВ Центр
+https://stream8.cinerama.uz/1025/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="RBKTV.ru@SD" tvg-country="RU" group-title="Россия | Новости",РБК ТВ
+https://online-video.rbc.ru/online2/rbctv.m3u8
+#EXTINF:-1 tvg-id="RT.ru@HD" tvg-country="RU" group-title="Россия | Новости",RT
+https://wisewatchoott.wiseplayout.com/RT/master.m3u8
+
+# --- РОССИЯ: МУЗЫКА ---
+#EXTINF:-1 tvg-id="MuzTV.ru@SD" tvg-country="RU" group-title="Россия | Музыка",МУЗ-ТВ
+https://stream8.cinerama.uz/1200/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="RUTV.ru@SD" tvg-country="RU" group-title="Россия | Музыка",RU.TV
+https://stream8.cinerama.uz/1202/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="BRIDGE.ru@SD" tvg-country="RU" group-title="Россия | Музыка",Bridge TV
+http://stream.mcquack.net/318/index.m3u8
+#EXTINF:-1 tvg-id="1HDMusicTelevision.ru@SD" tvg-country="RU" group-title="Россия | Музыка",1HD Music Television
+https://stream8.cinerama.uz/1267/tracks-v1a1/mono.m3u8
+
+# --- АЗЕРБАЙДЖАН ---
+#EXTINF:-1 tvg-id="AzTV.az@SD" tvg-country="AZ" group-title="Азербайджан | Общие",AzTV
+https://operativmm.az/tvs/az/stream9/index.m3u8
+#EXTINF:-1 tvg-id="ARB24.az@SD" tvg-country="AZ" group-title="Азербайджан | Новости",ARB 24
+https://operativmm.az/tvs/arb24/stream/index.m3u8
+#EXTINF:-1 tvg-id="AnewZTV.az" tvg-country="AZ" group-title="Азербайджан | Новости",AnewZ
+http://svln.li/anewz.m3u8
+#EXTINF:-1 tvg-id="BakuTV.az" tvg-country="AZ" group-title="Азербайджан | Новости",Baku TV
+https://rtmp.baku.tv/hls/bakutv_1080p.m3u8
+#EXTINF:-1 tvg-id="AzadTV.az@HD" tvg-country="AZ" group-title="Азербайджан | Общие",ATV
+https://lives.atv.az:5443/ATV_TV_STREAM/streams/atvcanli.m3u8
+#EXTINF:-1 tvg-id="SpaceTV.az" tvg-country="AZ" group-title="Азербайджан | Общие",Space TV
+https://operativmm.az/tvs/space/stream8/index.m3u8
+#EXTINF:-1 tvg-id="XezerTV.az@SD" tvg-country="AZ" group-title="Азербайджан | Общие",Xəzər TV
+https://xezer.tvstream.az/hls/stream/main_stream.m3u8
+#EXTINF:-1 tvg-id="KanalS.az@SD" tvg-country="AZ" group-title="Азербайджан | Общие",Kanal S
+https://lives.atv.az:5443/KANAL-S/streams/kanals.m3u8
+#EXTINF:-1 tvg-id="APATV.az" tvg-country="AZ" group-title="Азербайджан | Новости",APA TV
+http://stream.apa.tv/apastream/index.m3u8
