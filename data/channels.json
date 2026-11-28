@@ -1,0 +1,398 @@
+[
+  {
+    "id": "FirstChannel.ru",
+    "name": "Первый канал",
+    "country": "RU",
+    "categories": [
+      "general"
+    ],
+    "website": "https://www.1tv.ru/live"
+  },
+  {
+    "id": "Russia1.ru",
+    "name": "Россия 1",
+    "country": "RU",
+    "categories": [
+      "general"
+    ],
+    "website": "https://smotrim.ru/"
+  },
+  {
+    "id": "Russia24.ru",
+    "name": "Россия 24",
+    "country": "RU",
+    "categories": [
+      "news"
+    ],
+    "website": "https://smotrim.ru/"
+  },
+  {
+    "id": "RussiaK.ru",
+    "name": "Россия Культура",
+    "country": "RU",
+    "categories": [
+      "culture"
+    ],
+    "website": "https://smotrim.ru/"
+  },
+  {
+    "id": "NTV.ru",
+    "name": "НТВ",
+    "country": "RU",
+    "categories": [
+      "general"
+    ],
+    "website": "https://www.ntv.ru/"
+  },
+  {
+    "id": "CTC.ru",
+    "name": "СТС",
+    "country": "RU",
+    "categories": [
+      "series"
+    ],
+    "website": "https://ctc.ru/"
+  },
+  {
+    "id": "TNT.ru",
+    "name": "ТНТ",
+    "country": "RU",
+    "categories": [
+      "series"
+    ],
+    "website": "https://tnt-online.ru/"
+  },
+  {
+    "id": "REN-TV.ru",
+    "name": "РЕН ТВ",
+    "country": "RU",
+    "categories": [
+      "news"
+    ],
+    "website": "https://ren.tv/live"
+  },
+  {
+    "id": "5tv.ru",
+    "name": "Пятый канал",
+    "country": "RU",
+    "categories": [
+      "news"
+    ],
+    "website": "https://www.5-tv.ru/online/"
+  },
+  {
+    "id": "TV3.ru",
+    "name": "ТВ-3",
+    "country": "RU",
+    "categories": [
+      "series"
+    ],
+    "website": "https://tv3.ru/"
+  },
+  {
+    "id": "Friday.ru",
+    "name": "Пятница!",
+    "country": "RU",
+    "categories": [
+      "general"
+    ],
+    "website": "https://friday.ru/"
+  },
+  {
+    "id": "MuzTV.ru",
+    "name": "МУЗ-ТВ",
+    "country": "RU",
+    "categories": [
+      "music"
+    ],
+    "website": "https://muz-tv.ru/on-air/"
+  },
+  {
+    "id": "RuTV.ru",
+    "name": "RU.TV",
+    "country": "RU",
+    "categories": [
+      "music"
+    ],
+    "website": "https://ru.tv/"
+  },
+  {
+    "id": "BridgeTV.ru",
+    "name": "Bridge TV",
+    "country": "RU",
+    "categories": [
+      "music"
+    ],
+    "website": "https://bridgetv.ru/"
+  },
+  {
+    "id": "1HDMusicTelevision.ru",
+    "name": "Музыка Первого",
+    "country": "RU",
+    "categories": [
+      "music"
+    ],
+    "website": "https://1hd.ru/"
+  },
+  {
+    "id": "MatchTV.ru",
+    "name": "Матч ТВ",
+    "country": "RU",
+    "categories": [
+      "sports"
+    ],
+    "website": "https://matchtv.ru/on-air"
+  },
+  {
+    "id": "Zvezda.ru",
+    "name": "Звезда",
+    "country": "RU",
+    "categories": [
+      "news"
+    ],
+    "website": "https://tvzvezda.ru/"
+  },
+  {
+    "id": "OTR.ru",
+    "name": "ОТР",
+    "country": "RU",
+    "categories": [
+      "news"
+    ],
+    "website": "https://otr-online.ru/"
+  },
+  {
+    "id": "MIR24.ru",
+    "name": "МИР 24",
+    "country": "RU",
+    "categories": [
+      "news"
+    ],
+    "website": "https://mir24.tv/"
+  },
+  {
+    "id": "TVCenter.ru",
+    "name": "ТВ Центр",
+    "country": "RU",
+    "categories": [
+      "news"
+    ],
+    "website": "https://www.tvc.ru/"
+  },
+  {
+    "id": "Domashniy.ru",
+    "name": "Домашний",
+    "country": "RU",
+    "categories": [
+      "series"
+    ],
+    "website": "https://domashniy.ru/"
+  },
+  {
+    "id": "Carousel.ru",
+    "name": "Карусель",
+    "country": "RU",
+    "categories": [
+      "general"
+    ],
+    "website": "https://www.karusel-tv.ru/"
+  },
+  {
+    "id": "RBK.ru",
+    "name": "РБК ТВ",
+    "country": "RU",
+    "categories": [
+      "news"
+    ],
+    "website": "https://tv.rbc.ru/"
+  },
+  {
+    "id": "Moscow24.ru",
+    "name": "Москва 24",
+    "country": "RU",
+    "categories": [
+      "news"
+    ],
+    "website": "https://www.m24.ru/onair"
+  },
+  {
+    "id": "RT.ru",
+    "name": "RT",
+    "country": "RU",
+    "categories": [
+      "news"
+    ],
+    "website": "https://www.rt.com/"
+  },
+  {
+    "id": "AzTV.az",
+    "name": "AzTV",
+    "country": "AZ",
+    "categories": [
+      "general"
+    ],
+    "website": "https://aztv.az/az/live"
+  },
+  {
+    "id": "IctimaiTV.az",
+    "name": "İctimai TV",
+    "country": "AZ",
+    "categories": [
+      "general"
+    ],
+    "website": "https://itv.az/"
+  },
+  {
+    "id": "ARB.az",
+    "name": "ARB",
+    "country": "AZ",
+    "categories": [
+      "general"
+    ],
+    "website": "https://www.arbtv.az/"
+  },
+  {
+    "id": "ARB24.az",
+    "name": "ARB 24",
+    "country": "AZ",
+    "categories": [
+      "news"
+    ],
+    "website": "https://arb24.az/"
+  },
+  {
+    "id": "AnewZ.az",
+    "name": "AnewZ",
+    "country": "AZ",
+    "categories": [
+      "news"
+    ],
+    "website": "https://anewz.tv/"
+  },
+  {
+    "id": "BakuTV.az",
+    "name": "Baku TV",
+    "country": "AZ",
+    "categories": [
+      "news"
+    ],
+    "website": "https://baku.tv/"
+  },
+  {
+    "id": "RealTV.az",
+    "name": "Real TV",
+    "country": "AZ",
+    "categories": [
+      "news"
+    ],
+    "website": "https://realtv.az/"
+  },
+  {
+    "id": "ATV.az",
+    "name": "ATV",
+    "country": "AZ",
+    "categories": [
+      "general"
+    ],
+    "website": "https://atv.az/"
+  },
+  {
+    "id": "CBC.az",
+    "name": "CBC",
+    "country": "AZ",
+    "categories": [
+      "news"
+    ],
+    "website": "https://cbc.az/"
+  },
+  {
+    "id": "CBCSport.az",
+    "name": "CBC Sport",
+    "country": "AZ",
+    "categories": [
+      "sports"
+    ],
+    "website": "https://cbcsport.az/"
+  },
+  {
+    "id": "IdmanTV.az",
+    "name": "İdman TV",
+    "country": "AZ",
+    "categories": [
+      "sports"
+    ],
+    "website": "https://aztv.az/"
+  },
+  {
+    "id": "MedeniyyetTV.az",
+    "name": "Mədəniyyət TV",
+    "country": "AZ",
+    "categories": [
+      "culture"
+    ],
+    "website": "https://aztv.az/"
+  },
+  {
+    "id": "SpaceTV.az",
+    "name": "Space TV",
+    "country": "AZ",
+    "categories": [
+      "general"
+    ],
+    "website": "https://space.az/"
+  },
+  {
+    "id": "XazarTV.az",
+    "name": "Xəzər TV",
+    "country": "AZ",
+    "categories": [
+      "general"
+    ],
+    "website": "https://xezer.tv/"
+  },
+  {
+    "id": "KanalS.az",
+    "name": "Kanal S",
+    "country": "AZ",
+    "categories": [
+      "general"
+    ],
+    "website": "https://kanals.az/"
+  },
+  {
+    "id": "DunyaTV.az",
+    "name": "Dünya TV",
+    "country": "AZ",
+    "categories": [
+      "general"
+    ],
+    "website": "https://dunyatv.az/"
+  },
+  {
+    "id": "NaxcivanTV.az",
+    "name": "Naxçıvan TV",
+    "country": "AZ",
+    "categories": [
+      "general"
+    ],
+    "website": "https://ntv.az/"
+  },
+  {
+    "id": "BiznesTV.az",
+    "name": "Biznes TV",
+    "country": "AZ",
+    "categories": [
+      "news"
+    ],
+    "website": "https://biznestv.az/"
+  },
+  {
+    "id": "APATV.az",
+    "name": "APA TV",
+    "country": "AZ",
+    "categories": [
+      "news"
+    ],
+    "website": "https://apa.az/"
+  }
+]
