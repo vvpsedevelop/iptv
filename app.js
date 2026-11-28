@@ -232,14 +232,19 @@ function updateCounts() {
 }
 async function loadCatalogue() {
   try {
-    const [channelsResponse, logosResponse, fallbackResponse] = await Promise.all([
+    const [channelsResult, logosResult, fallbackResult] = await Promise.allSettled([
       fetch(API.channels, {cache:"no-cache"}),
       fetch(API.logos, {cache:"no-cache"}),
       fetch(FALLBACK_CHANNELS_URL, {cache:"no-cache"})
     ]);
-    if (!channelsResponse.ok) throw new Error("Не удалось получить список каналов.");
+    if (channelsResult.status !== "fulfilled" || !channelsResult.value.ok) {
+      throw new Error("Не удалось получить список каналов.");
+    }
+    const channelsResponse = channelsResult.value;
+    const logosResponse = logosResult.status === "fulfilled" ? logosResult.value : null;
+    const fallbackResponse = fallbackResult.status === "fulfilled" ? fallbackResult.value : null;
     const apiChannels = await channelsResponse.json();
-    const fallback = fallbackResponse.ok ? await fallbackResponse.json() : [];
+    const fallback = fallbackResponse?.ok ? await fallbackResponse.json() : [];
     const combined = new Map();
     for (const channel of [...fallback, ...apiChannels]) {
       if (!channel || !["RU","AZ"].includes(channel.country) || channel.is_nsfw === true || channel.closed) continue;
@@ -265,7 +270,7 @@ async function loadCatalogue() {
       }
     }
     state.catalogue = [...deduplicated.values()];
-    if (logosResponse.ok) {
+    if (logosResponse?.ok) {
       const logos = await logosResponse.json();
       for (const logo of logos) {
         if (!logo.channel || !logo.url || !validWebUrl(logo.url)) continue;
