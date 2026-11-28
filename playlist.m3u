@@ -125,7 +125,7 @@ https://stream8.cinerama.uz/1237/index.m3u8
 http://176.118.197.101/KinoTvHD/index.m3u8
 #EXTINF:-1 tvg-id="viju-comedy" tvg-logo="https://i.imgur.com/y0mxv1V.png" tvg-country="RU" group-title="Россия | Кино и сериалы",Viju+ Comedy
 https://stream8.cinerama.uz/1061/index.m3u8
-#EXTINF:-1 tvg-id="комедия" tvg-logo="https://ngrch.github.io/iptv/logos/kinokomedia.png" tvg-country="RU" group-title="Россия | Кино и сериалы",Комедия
+#EXTINF:-1 tvg-id="комедия" tvg-logo="https://iptvx.one/picons/russkaya-komedia.png" tvg-country="RU" group-title="Россия | Кино и сериалы",Комедия
 http://176.118.197.101/Komediya/index.m3u8
 #EXTINF:-1 tvg-id="киномикс" tvg-logo="https://ngrch.github.io/iptv/logos/kinomix.png" tvg-country="RU" group-title="Россия | Кино и сериалы",Киномикс
 http://switch.tv.kvant-telecom.ru/kinomix/index.m3u8
@@ -332,8 +332,6 @@ http://switch.tv.kvant-telecom.ru/mult_i_muzika/index.m3u8
 http://switch.tv.kvant-telecom.ru/bridge/index.m3u8
 #EXTINF:-1 tvg-id="NarodMusic.ru" tvg-logo="https://portal.tv.kvant-telecom.ru/image/narodnaya_muzika.png" tvg-country="RU" group-title="Россия | Музыка",Телеканал народной музыки HD
 http://switch.tv.kvant-telecom.ru/telekanal_narodnoi_muziki_HD/index.m3u8
-#EXTINF:-1 tvg-id="RTGHD2.ru" tvg-logo="https://portal.tv.kvant-telecom.ru/image/rtg_hd.png" tvg-country="RU" group-title="Россия | Познавательные",RTG HD (резерв)
-http://switch.tv.kvant-telecom.ru/rtg_HD/index.m3u8
 #EXTINF:-1 tvg-id="MatchStrana.ru" tvg-logo="https://portal.tv.kvant-telecom.ru/image/match_strana.png" tvg-country="RU" group-title="Россия | Спорт",Матч! Страна
 http://switch.tv.kvant-telecom.ru/match_strana/index.m3u8
 #EXTINF:-1 tvg-id="360HD.ru" tvg-logo="https://portal.tv.kvant-telecom.ru/image/360.png" tvg-country="RU" group-title="Россия | Новости",360 HD
