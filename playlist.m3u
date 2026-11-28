@@ -92,6 +92,6 @@ https://stream.smotrim.ru/hls3/fasttv04/playlist_3.m3u8
 # --- РОССИЯ: ДОПОЛНИТЕЛЬНЫЕ БЕСПЛАТНЫЕ КИНОКАНАЛЫ ---
 # Потоки 100% от Смотрим; доступность вещания зависит от региона и вещателя.
 #EXTINF:-1 tvg-id="fasttv-gorkogo" tvg-country="RU" group-title="Россия | Кино и сериалы",100% Горького
-https://stream.smotrim.ru/hls2/fasttv05/playlist_3.m3u8
+https://stream.smotrim.ru/hls2/fasttv07/playlist_3.m3u8
 #EXTINF:-1 tvg-id="fasttv-k1" tvg-country="RU" group-title="Россия | Кино и сериалы",100% К1
-https://stream.smotrim.ru/hls2/fasttv06/playlist_3.m3u8
+https://stream.smotrim.ru/hls2/fasttv08/playlist_2.m3u8
