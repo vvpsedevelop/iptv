@@ -334,3 +334,9 @@ http://switch.tv.kvant-telecom.ru/bridge/index.m3u8
 http://switch.tv.kvant-telecom.ru/telekanal_narodnoi_muziki_HD/index.m3u8
 #EXTINF:-1 tvg-id="RTGHD2.ru" tvg-logo="https://portal.tv.kvant-telecom.ru/image/rtg_hd.png" tvg-country="RU" group-title="Россия | Познавательные",RTG HD (резерв)
 http://switch.tv.kvant-telecom.ru/rtg_HD/index.m3u8
+#EXTINF:-1 tvg-id="MatchStrana.ru" tvg-logo="https://portal.tv.kvant-telecom.ru/image/match_strana.png" tvg-country="RU" group-title="Россия | Спорт",Матч! Страна
+http://switch.tv.kvant-telecom.ru/match_strana/index.m3u8
+#EXTINF:-1 tvg-id="360HD.ru" tvg-logo="https://portal.tv.kvant-telecom.ru/image/360.png" tvg-country="RU" group-title="Россия | Новости",360 HD
+http://switch.tv.kvant-telecom.ru/360_HD/index.m3u8
+#EXTINF:-1 tvg-id="ZhiviAktivno.ru" tvg-logo="https://portal.tv.kvant-telecom.ru/image/zhivi_aktivno.png" tvg-country="RU" group-title="Россия | Познавательные",Живи активно HD
+http://switch.tv.kvant-telecom.ru/zhivi_aktivno_HD/index.m3u8
