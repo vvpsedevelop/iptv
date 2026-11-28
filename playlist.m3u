@@ -1,40 +1,39 @@
-#EXTM3U
-
+#EXTM3U url-tvg="https://iptvx.one/EPG_LITE"
 # --- РОССИЯ: ОСНОВНЫЕ ---
-#EXTINF:-1 tvg-id="ChannelOne.ru@SD" tvg-country="RU" group-title="Россия | Общие",Первый канал
-https://stream8.cinerama.uz/1214/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="ChannelOne.ru@SD" tvg-logo="https://ngrch.github.io/iptv/logos/perviy.png" tvg-country="RU" group-title="Россия | Общие",Первый канал
+https://stream8.cinerama.uz/1214/index.m3u8
 #EXTINF:-1 tvg-id="Russia1.ru@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/11-%D0%B9_%D0%BB%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F-1.svg/512px-11-%D0%B9_%D0%BB%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F-1.svg.png" tvg-country="RU" group-title="Россия | Общие",Россия 1
-https://stream8.cinerama.uz/1020/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="RussiaK.ru@SD" tvg-country="RU" group-title="Россия | Общие",Россия Культура
-https://stream8.cinerama.uz/1048/tracks-v1a1/mono.m3u8
+https://stream8.cinerama.uz/1020/index.m3u8
+#EXTINF:-1 tvg-id="RussiaK.ru@SD" tvg-logo="https://ngrch.github.io/iptv/logos/rossiya_k.png" tvg-country="RU" group-title="Россия | Общие",Россия Культура
+https://stream8.cinerama.uz/1048/index.m3u8
 #EXTINF:-1 tvg-id="NTV.ru@SD" tvg-logo="https://i.imgur.com/9r1BKzK.png" tvg-country="RU" group-title="Россия | Общие",НТВ
-https://stream8.cinerama.uz/1023/tracks-v1a1/mono.m3u8
+https://stream8.cinerama.uz/1023/index.m3u8
 #EXTINF:-1 tvg-id="TNT.ru@SD" tvg-logo="https://i.imgur.com/1WqIPOB.png" tvg-country="RU" group-title="Россия | Развлечения",ТНТ
 http://ott-cdn.ucom.am/s19/index.m3u8
 #EXTINF:-1 tvg-id="RENTV.ru@SD" tvg-logo="https://i.postimg.cc/h499HRXh/rentv.png" tvg-country="RU" group-title="Россия | Развлечения",РЕН ТВ
 http://31.148.5.241/kanal_11/index.m3u8
-#EXTINF:-1 tvg-id="Channel5.ru@SD" tvg-country="RU" group-title="Россия | Общие",Пятый канал
+#EXTINF:-1 tvg-id="Channel5.ru@SD" tvg-logo="https://ngrch.github.io/iptv/logos/pyatiy.png" tvg-country="RU" group-title="Россия | Общие",Пятый канал
 http://31.148.5.241/kanal_5/index.m3u8
 #EXTINF:-1 tvg-id="TV3.ru@SD" tvg-logo="https://i.imgur.com/JLAvq8O.png" tvg-country="RU" group-title="Россия | Развлечения",ТВ-3
 http://31.148.5.241/kanal_15/index.m3u8
 #EXTINF:-1 tvg-id="Friday.ru@SD" tvg-logo="https://i.imgur.com/UfmlXxe.png" tvg-country="RU" group-title="Россия | Развлечения",Пятница!
 http://31.148.5.241/kanal_16/index.m3u8
 #EXTINF:-1 tvg-id="Zvezda.ru@SD" tvg-logo="https://i.imgur.com/4PAcpfM.png" tvg-country="RU" group-title="Россия | Общие",Звезда
-https://stream8.cinerama.uz/1050/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="OTR.ru@SD" tvg-country="RU" group-title="Россия | Общие",ОТР
+https://stream8.cinerama.uz/1050/index.m3u8
+#EXTINF:-1 tvg-id="OTR.ru@SD" tvg-logo="https://ngrch.github.io/iptv/logos/otr.png" tvg-country="RU" group-title="Россия | Общие",ОТР
 http://flussonic.linkintel.ru/otr/index.m3u8
-#EXTINF:-1 tvg-id="Domashniy.ru@SD" tvg-country="RU" group-title="Россия | Развлечения",Домашний
+#EXTINF:-1 tvg-id="Domashniy.ru@SD" tvg-logo="https://ngrch.github.io/iptv/logos/domashniy.png" tvg-country="RU" group-title="Россия | Развлечения",Домашний
 http://31.148.5.241/kanal_14/index.m3u8
-#EXTINF:-1 tvg-id="Carousel.ru@SD" tvg-country="RU" group-title="Россия | Детские",Карусель
+#EXTINF:-1 tvg-id="Carousel.ru@SD" tvg-logo="https://ngrch.github.io/iptv/logos/karusel.png" tvg-country="RU" group-title="Россия | Детские",Карусель
 https://stream.smotrim.ru/hls2/karusel/playlist_3.m3u8
 
 # --- РОССИЯ: НОВОСТИ ---
-#EXTINF:-1 tvg-id="Russia24.ru@SD" tvg-country="RU" group-title="Россия | Новости",Россия 24
+#EXTINF:-1 tvg-id="Russia24.ru@SD" tvg-logo="https://ngrch.github.io/iptv/logos/rossiya_24.png" tvg-country="RU" group-title="Россия | Новости",Россия 24
 https://stream.smotrim.ru/hls2/givc11_hd/playlist_4.m3u8
-#EXTINF:-1 tvg-id="Mir24.ru@SD" tvg-country="RU" group-title="Россия | Новости",МИР 24
+#EXTINF:-1 tvg-id="Mir24.ru@SD" tvg-logo="https://ngrch.github.io/iptv/logos/mir.png" tvg-country="RU" group-title="Россия | Новости",МИР 24
 http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mir24_2500/playlist.m3u8
-#EXTINF:-1 tvg-id="TVCentr.ru@SD" tvg-country="RU" group-title="Россия | Новости",ТВ Центр
-https://stream8.cinerama.uz/1025/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="TVCentr.ru@SD" tvg-logo="https://ngrch.github.io/iptv/logos/tv_tsentr.png" tvg-country="RU" group-title="Россия | Новости",ТВ Центр
+https://stream8.cinerama.uz/1025/index.m3u8
 #EXTINF:-1 tvg-id="RBKTV.ru@SD" tvg-country="RU" group-title="Россия | Новости",РБК ТВ
 https://online-video.rbc.ru/online2/rbctv.m3u8
 #EXTINF:-1 tvg-id="RT.ru@HD" tvg-country="RU" group-title="Россия | Новости",RT
@@ -42,10 +41,10 @@ https://wisewatchoott.wiseplayout.com/RT/master.m3u8
 
 # --- РОССИЯ: МУЗЫКА ---
 #EXTINF:-1 tvg-id="MuzTV.ru@SD" tvg-logo="https://i.imgur.com/Ml3qqOF.png" tvg-country="RU" group-title="Россия | Музыка",МУЗ-ТВ
-https://stream8.cinerama.uz/1200/tracks-v1a1/mono.m3u8
+https://stream8.cinerama.uz/1200/index.m3u8
 #EXTINF:-1 tvg-id="RUTV.ru@SD" tvg-logo="https://i.postimg.cc/cHV6HC6w/rutv.png" tvg-country="RU" group-title="Россия | Музыка",RU.TV
-https://stream8.cinerama.uz/1202/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="BRIDGE.ru@SD" tvg-country="RU" group-title="Россия | Музыка",Bridge TV
+https://stream8.cinerama.uz/1202/index.m3u8
+#EXTINF:-1 tvg-id="BRIDGE.ru@SD" tvg-logo="https://ngrch.github.io/iptv/logos/bridge.png" tvg-country="RU" group-title="Россия | Музыка",Bridge TV
 http://stream.mcquack.net/318/index.m3u8
 #EXTINF:-1 tvg-id="1HDMusicTelevision.ru@SD" tvg-country="RU" group-title="Россия | Музыка",1HD Music Television
 https://stream8.cinerama.uz/1267/tracks-v1a1/mono.m3u8
@@ -96,3 +95,111 @@ https://stream.smotrim.ru/hls2/fasttv07/playlist_3.m3u8
 https://stream.smotrim.ru/hls2/fasttv08/playlist_2.m3u8
 #EXTINF:-1 tvg-id="Smotrim100Fakty.ru@SD" tvg-logo="https://i.imgur.com/dB3cJzO.png" tvg-country="RU" group-title="Россия | Кино и сериалы",Смотрим: 100% Факты
 https://stream.smotrim.ru/hls2/fasttv06/playlist_3.m3u8
+
+# --- РОССИЯ: КИНО И СЕРИАЛЫ (ОТКРЫТЫЕ ПУБЛИЧНЫЕ ПОТОКИ) ---
+#EXTINF:-1 tvg-id="mosfilm" tvg-logo="https://ngrch.github.io/iptv/logos/mosfilm.png" tvg-country="RU" group-title="Россия | Кино и сериалы",Мосфильм Золотая коллекция
+http://185.121.1.163:8083/Mosfilm/index.m3u8
+#EXTINF:-1 tvg-id="pobeda" tvg-logo="https://ngrch.github.io/iptv/logos/pobeda.png" tvg-country="RU" group-title="Россия | Кино и сериалы",Победа
+https://streaming.thestream.cyou/live/43.m3u8
+#EXTINF:-1 tvg-id="domkino" tvg-logo="https://ngrch.github.io/iptv/logos/dom_kino.png" tvg-country="RU" group-title="Россия | Кино и сериалы",Дом Кино
+https://streaming.thestream.cyou/live/44.m3u8
+#EXTINF:-1 tvg-id="kinokomedia" tvg-logo="https://ngrch.github.io/iptv/logos/kinokomedia.png" tvg-country="RU" group-title="Россия | Кино и сериалы",Кинокомедия
+https://stream8.cinerama.uz/1232/index.m3u8
+#EXTINF:-1 tvg-id="tv1000" tvg-logo="https://ngrch.github.io/iptv/logos/viju_tv1000.png" tvg-country="RU" group-title="Россия | Кино и сериалы",Viju TV1000
+https://stream8.cinerama.uz/1058/index.m3u8
+#EXTINF:-1 tvg-id="tv1000-russkoe-kino" tvg-logo="https://ngrch.github.io/iptv/logos/viju_russkoe.png" tvg-country="RU" group-title="Россия | Кино и сериалы",Viju TV1000 Русское
+https://flussonic.mkpnet.ru/tv-7510472b0133abb2/video.m3u8
+#EXTINF:-1 tvg-id="tv1000-action" tvg-logo="https://ngrch.github.io/iptv/logos/viju_action.png" tvg-country="RU" group-title="Россия | Кино и сериалы",Viju TV1000 Action
+https://stream8.cinerama.uz/1225/index.m3u8
+#EXTINF:-1 tvg-id="kinopremiera-hd" tvg-logo="https://ngrch.github.io/iptv/logos/kinopremiera.png" tvg-country="RU" group-title="Россия | Кино и сериалы",Кинопремьера
+http://185.121.1.163:8083/Kinopremyera/index.m3u8
+#EXTINF:-1 tvg-id="kinopremiera-int" tvg-logo="https://ngrch.github.io/iptv/logos/kinopremiera.png" tvg-country="RU" group-title="Россия | Кино и сериалы",Кинопремьера International
+https://stream8.cinerama.uz/1207/index.m3u8
+#EXTINF:-1 tvg-id="kinoxit-int" tvg-logo="https://ngrch.github.io/iptv/logos/kinohit.png" tvg-country="RU" group-title="Россия | Кино и сериалы",Кинохит
+https://stream8.cinerama.uz/1055/index.m3u8
+#EXTINF:-1 tvg-id="cinema-ru" tvg-logo="https://ngrch.github.io/iptv/logos/cinema.png" tvg-country="RU" group-title="Россия | Кино и сериалы",Cinema
+http://176.118.197.101/Cinema/index.m3u8
+#EXTINF:-1 tvg-id="muzhskoe-kino" tvg-logo="https://ngrch.github.io/iptv/logos/muzhskoe.png" tvg-country="RU" group-title="Россия | Кино и сериалы",Мужское кино
+https://stream8.cinerama.uz/1237/index.m3u8
+#EXTINF:-1 tvg-id="кино-тв" tvg-country="RU" group-title="Россия | Кино и сериалы",Кино ТВ
+http://176.118.197.101/KinoTvHD/index.m3u8
+#EXTINF:-1 tvg-id="ovaa" tvg-country="RU" group-title="Россия | Кино и сериалы",OVAA
+http://tv.tuva.ru/ovaa/index.m3u8
+#EXTINF:-1 tvg-id="viju-premiere" tvg-country="RU" group-title="Россия | Кино и сериалы",Viju+ Premiere
+https://stream8.cinerama.uz/1056/index.m3u8
+#EXTINF:-1 tvg-id="viju-comedy" tvg-country="RU" group-title="Россия | Кино и сериалы",Viju+ Comedy
+https://stream8.cinerama.uz/1061/index.m3u8
+#EXTINF:-1 tvg-id="комедия" tvg-country="RU" group-title="Россия | Кино и сериалы",Комедия
+http://176.118.197.101/Komediya/index.m3u8
+#EXTINF:-1 tvg-id="киномикс" tvg-country="RU" group-title="Россия | Кино и сериалы",Киномикс
+https://stream8.cinerama.uz/1233/index.m3u8
+#EXTINF:-1 tvg-id="киносвидание" tvg-country="RU" group-title="Россия | Кино и сериалы",Киносвидание
+https://stream8.cinerama.uz/1203/index.m3u8
+#EXTINF:-1 tvg-id="киносемья" tvg-country="RU" group-title="Россия | Кино и сериалы",Киносемья
+https://stream8.cinerama.uz/1234/index.m3u8
+#EXTINF:-1 tvg-id="киноман" tvg-country="RU" group-title="Россия | Кино и сериалы",Киноман
+http://185.121.1.163:8083/Kinoman/index.m3u8
+#EXTINF:-1 tvg-id="киноменю" tvg-country="RU" group-title="Россия | Кино и сериалы",КиноМеню
+https://stitch.teletarget.ru/vintera/kinomenu/index.m3u8
+#EXTINF:-1 tvg-id="родное-кино" tvg-country="RU" group-title="Россия | Кино и сериалы",Родное кино
+https://stream8.cinerama.uz/1052/index.m3u8
+#EXTINF:-1 tvg-id="наше-новое-кино" tvg-country="RU" group-title="Россия | Кино и сериалы",Наше новое кино
+https://stream8.cinerama.uz/1051/index.m3u8
+#EXTINF:-1 tvg-id="кинопоказ" tvg-country="RU" group-title="Россия | Кино и сериалы",Кинопоказ
+https://stream8.cinerama.uz/1057/index.m3u8
+#EXTINF:-1 tvg-id="любимое-кино" tvg-country="RU" group-title="Россия | Кино и сериалы",Любимое кино
+http://176.118.197.101/LubimoeKino/index.m3u8
+#EXTINF:-1 tvg-id="hollywood" tvg-country="RU" group-title="Россия | Кино и сериалы",Hollywood
+https://stream8.cinerama.uz/1443/index.m3u8
+#EXTINF:-1 tvg-id="иллюзион-" tvg-country="RU" group-title="Россия | Кино и сериалы",Иллюзион+
+http://176.118.197.101/Illuzion+/index.m3u8
+#EXTINF:-1 tvg-id="вс-тв-hd" tvg-country="RU" group-title="Россия | Кино и сериалы",Всё ТВ HD
+https://zabava-htlive.cdn.ngenix.net/hls/CH_VSETVHD/variant.m3u8
+#EXTINF:-1 tvg-id="индийское-кино" tvg-country="RU" group-title="Россия | Кино и сериалы",Индийское кино
+https://stream8.cinerama.uz/1060/index.m3u8
+#EXTINF:-1 tvg-id="еврокино" tvg-country="RU" group-title="Россия | Кино и сериалы",Еврокино
+http://176.118.197.101/Evrokino/index.m3u8
+#EXTINF:-1 tvg-id="советское-кино" tvg-country="RU" group-title="Россия | Кино и сериалы",Советское кино
+http://stitch.teletarget.ru/vintera/sovietmovie/index.m3u8
+#EXTINF:-1 tvg-id="bollywood" tvg-country="RU" group-title="Россия | Кино и сериалы",Bollywood
+https://stream8.cinerama.uz/1444/index.m3u8
+#EXTINF:-1 tvg-id="техно-24-т24" tvg-country="RU" group-title="Россия | Кино и сериалы",Техно 24 Т24
+https://stream8.cinerama.uz/1037/index.m3u8
+#EXTINF:-1 tvg-id="арсенал" tvg-country="RU" group-title="Россия | Кино и сериалы",Арсенал
+https://stream8.cinerama.uz/1414/index.m3u8
+#EXTINF:-1 tvg-id="арт" tvg-country="RU" group-title="Россия | Кино и сериалы",Арт
+http://185.23.80.23:8080/ART/index.m3u8
+#EXTINF:-1 tvg-id="классика-кино" tvg-country="RU" group-title="Россия | Кино и сериалы",Классика Кино
+https://serv25.vintera.tv/dai/k_kino_dai_scte-35/playlist.m3u8
+#EXTINF:-1 tvg-id="kinoseria" tvg-logo="https://ngrch.github.io/iptv/logos/kinoseria.png" tvg-country="RU" group-title="Россия | Кино и сериалы",Киносерия
+https://stream8.cinerama.uz/1235/index.m3u8
+#EXTINF:-1 tvg-id="ntv-xit" tvg-logo="https://ngrch.github.io/iptv/logos/ntv_hit.png" tvg-country="RU" group-title="Россия | Кино и сериалы",НТВ Хит
+https://cdn.ntv.ru/th_hit/index.m3u8
+#EXTINF:-1 tvg-id="дорама" tvg-country="RU" group-title="Россия | Кино и сериалы",Дорама
+https://stream8.cinerama.uz/1273/index.m3u8
+#EXTINF:-1 tvg-id="телекафе" tvg-country="RU" group-title="Россия | Кино и сериалы",Телекафе
+https://stream8.cinerama.uz/1035/index.m3u8
+#EXTINF:-1 tvg-id="viju-serial" tvg-country="RU" group-title="Россия | Кино и сериалы",Viju+ Serial
+https://stream8.cinerama.uz/1224/index.m3u8
+#EXTINF:-1 tvg-id="start-air" tvg-country="RU" group-title="Россия | Кино и сериалы",Start Air
+http://176.118.197.101/START_AIR/index.m3u8
+#EXTINF:-1 tvg-id="нтв-сериал" tvg-country="RU" group-title="Россия | Кино и сериалы",НТВ Сериал
+https://cdn.ntv.ru/th_serial/index.m3u8
+#EXTINF:-1 tvg-id="star-cinema" tvg-country="RU" group-title="Россия | Кино и сериалы",Star Cinema
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=4158
+#EXTINF:-1 tvg-id="киносезон" tvg-country="RU" group-title="Россия | Кино и сериалы",Киносезон
+https://stitch.teletarget.ru/vintera/movieseason/index.m3u8
+#EXTINF:-1 tvg-id="п-с" tvg-country="RU" group-title="Россия | Кино и сериалы",Пёс
+https://cdn-dvr.ntv.ru/Pes/tracks-v1a1/rewind-240.ts.m3u8
+#EXTINF:-1 tvg-id="скорая-помощь" tvg-country="RU" group-title="Россия | Кино и сериалы",Скорая помощь
+https://cdn-dvr.ntv.ru/Skoraja_pomosh/tracks-v1a1/rewind-240.ts.m3u8
+#EXTINF:-1 tvg-id="viasat-history" tvg-logo="https://ngrch.github.io/iptv/logos/viju_history.png" tvg-country="RU" group-title="Россия | Кино и сериалы",Viju History
+https://stream8.cinerama.uz/1046/index.m3u8
+#EXTINF:-1 tvg-id="istoria" tvg-logo="https://ngrch.github.io/iptv/logos/istoriya.png" tvg-country="RU" group-title="Россия | Кино и сериалы",История
+https://stream8.cinerama.uz/1266/index.m3u8
+#EXTINF:-1 tvg-id="ретро" tvg-country="RU" group-title="Россия | Кино и сериалы",Ретро
+http://176.118.197.101/Retro/index.m3u8
+#EXTINF:-1 tvg-id="365-дней" tvg-country="RU" group-title="Россия | Кино и сериалы",365 дней
+https://stream8.cinerama.uz/1242/index.m3u8
+#EXTINF:-1 tvg-id="nst" tvg-logo="https://ngrch.github.io/iptv/logos/nst.png" tvg-country="RU" group-title="Россия | Кино и сериалы",НСТ
+http://176.118.197.101/HCT/index.m3u8
