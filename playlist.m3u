@@ -3,24 +3,24 @@
 # --- РОССИЯ: ОСНОВНЫЕ ---
 #EXTINF:-1 tvg-id="ChannelOne.ru@SD" tvg-country="RU" group-title="Россия | Общие",Первый канал
 https://stream8.cinerama.uz/1214/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="Russia1.ru@SD" tvg-country="RU" group-title="Россия | Общие",Россия 1
-https://stream8.cinerama.uz/1020/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/11-%D0%B9_%D0%BB%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F-1.svg/512px-11-%D0%B9_%D0%BB%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F-1.svg.png" tvg-country="RU" group-title="Россия | Общие",Россия 1
+https://stream8.cinerama.uz/1020/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="RussiaK.ru@SD" tvg-country="RU" group-title="Россия | Общие",Россия Культура
-https://stream8.cinerama.uz/1048/index.m3u8
-#EXTINF:-1 tvg-id="NTV.ru@SD" tvg-country="RU" group-title="Россия | Общие",НТВ
-https://cdn.ntv.ru/ntv-msk_hd/index.m3u8
-#EXTINF:-1 tvg-id="TNT.ru@SD" tvg-country="RU" group-title="Россия | Развлечения",ТНТ
-http://s7.merlive.am/tnthd/index.m3u8
-#EXTINF:-1 tvg-id="RENTV.ru@SD" tvg-country="RU" group-title="Россия | Развлечения",РЕН ТВ
-http://s7.merlive.am/RENTV/index.m3u8
+https://stream8.cinerama.uz/1048/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="NTV.ru@SD" tvg-logo="https://i.imgur.com/9r1BKzK.png" tvg-country="RU" group-title="Россия | Общие",НТВ
+https://stream8.cinerama.uz/1023/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="TNT.ru@SD" tvg-logo="https://i.imgur.com/1WqIPOB.png" tvg-country="RU" group-title="Россия | Развлечения",ТНТ
+http://ott-cdn.ucom.am/s19/index.m3u8
+#EXTINF:-1 tvg-id="RENTV.ru@SD" tvg-logo="https://i.postimg.cc/h499HRXh/rentv.png" tvg-country="RU" group-title="Россия | Развлечения",РЕН ТВ
+http://31.148.5.241/kanal_11/index.m3u8
 #EXTINF:-1 tvg-id="Channel5.ru@SD" tvg-country="RU" group-title="Россия | Общие",Пятый канал
 http://31.148.5.241/kanal_5/index.m3u8
-#EXTINF:-1 tvg-id="TV3.ru@SD" tvg-country="RU" group-title="Россия | Развлечения",ТВ-3
-http://s7.merlive.am/TV3International/index.m3u8
-#EXTINF:-1 tvg-id="Friday.ru@SD" tvg-country="RU" group-title="Россия | Развлечения",Пятница!
-https://vod.tuva.ru/friday/index.m3u8
-#EXTINF:-1 tvg-id="Zvezda.ru@SD" tvg-country="RU" group-title="Россия | Общие",Звезда
-https://tvzvezda.bonus-tv.ru/cdn/tvzvezda/playlist.m3u8
+#EXTINF:-1 tvg-id="TV3.ru@SD" tvg-logo="https://i.imgur.com/JLAvq8O.png" tvg-country="RU" group-title="Россия | Развлечения",ТВ-3
+http://31.148.5.241/kanal_15/index.m3u8
+#EXTINF:-1 tvg-id="Friday.ru@SD" tvg-logo="https://i.imgur.com/UfmlXxe.png" tvg-country="RU" group-title="Россия | Развлечения",Пятница!
+http://31.148.5.241/kanal_16/index.m3u8
+#EXTINF:-1 tvg-id="Zvezda.ru@SD" tvg-logo="https://i.imgur.com/4PAcpfM.png" tvg-country="RU" group-title="Россия | Общие",Звезда
+https://stream8.cinerama.uz/1050/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="OTR.ru@SD" tvg-country="RU" group-title="Россия | Общие",ОТР
 http://flussonic.linkintel.ru/otr/index.m3u8
 #EXTINF:-1 tvg-id="Domashniy.ru@SD" tvg-country="RU" group-title="Россия | Развлечения",Домашний
@@ -34,17 +34,17 @@ https://stream.smotrim.ru/hls2/givc11_hd/playlist_4.m3u8
 #EXTINF:-1 tvg-id="Mir24.ru@SD" tvg-country="RU" group-title="Россия | Новости",МИР 24
 http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mir24_2500/playlist.m3u8
 #EXTINF:-1 tvg-id="TVCentr.ru@SD" tvg-country="RU" group-title="Россия | Новости",ТВ Центр
-https://stream8.cinerama.uz/1025/index.m3u8
+https://stream8.cinerama.uz/1025/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="RBKTV.ru@SD" tvg-country="RU" group-title="Россия | Новости",РБК ТВ
 https://online-video.rbc.ru/online2/rbctv.m3u8
 #EXTINF:-1 tvg-id="RT.ru@HD" tvg-country="RU" group-title="Россия | Новости",RT
 https://wisewatchoott.wiseplayout.com/RT/master.m3u8
 
 # --- РОССИЯ: МУЗЫКА ---
-#EXTINF:-1 tvg-id="MuzTV.ru@SD" tvg-country="RU" group-title="Россия | Музыка",МУЗ-ТВ
-https://stream8.cinerama.uz/1200/index.m3u8
-#EXTINF:-1 tvg-id="RUTV.ru@SD" tvg-country="RU" group-title="Россия | Музыка",RU.TV
-https://stream8.cinerama.uz/1202/index.m3u8
+#EXTINF:-1 tvg-id="MuzTV.ru@SD" tvg-logo="https://i.imgur.com/Ml3qqOF.png" tvg-country="RU" group-title="Россия | Музыка",МУЗ-ТВ
+https://stream8.cinerama.uz/1200/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="RUTV.ru@SD" tvg-logo="https://i.postimg.cc/cHV6HC6w/rutv.png" tvg-country="RU" group-title="Россия | Музыка",RU.TV
+https://stream8.cinerama.uz/1202/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="BRIDGE.ru@SD" tvg-country="RU" group-title="Россия | Музыка",Bridge TV
 http://stream.mcquack.net/318/index.m3u8
 #EXTINF:-1 tvg-id="1HDMusicTelevision.ru@SD" tvg-country="RU" group-title="Россия | Музыка",1HD Music Television
@@ -72,11 +72,11 @@ http://stream.apa.tv/apastream/index.m3u8
 
 # --- РОССИЯ: КИНО И СЕРИАЛЫ (БЕСПЛАТНЫЕ ОФИЦИАЛЬНЫЕ ЭФИРЫ) ---
 # Потоки опубликованы в открытом списке Free-TV/IPTV как бесплатные эфиры Смотрим.
-#EXTINF:-1 tvg-country="RU" group-title="Россия | Кино и сериалы",Смотрим: Мелодрамы
+#EXTINF:-1 tvg-id="SmotrimMelodramy.ru@SD" tvg-logo="https://cdn-st1.smotrim.ru/vh/pictures/r/456/967/6.png" tvg-country="RU" group-title="Россия | Кино и сериалы",Смотрим: Мелодрамы
 https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-02.smil/playlist.m3u8
-#EXTINF:-1 tvg-country="RU" group-title="Россия | Кино и сериалы",Смотрим: Тайны
+#EXTINF:-1 tvg-id="SmotrimTayny.ru@SD" tvg-logo="https://cdn-st3.smotrim.ru/vh/pictures/r/456/396/2.png" tvg-country="RU" group-title="Россия | Кино и сериалы",Смотрим: Тайны
 https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-07.smil/playlist.m3u8
-#EXTINF:-1 tvg-country="RU" group-title="Россия | Кино и сериалы",Смотрим: Честный детектив
+#EXTINF:-1 tvg-id="SmotrimChestnyyDetektiv.ru@SD" tvg-logo="https://cdn-st3.smotrim.ru/vh/pictures/r/444/241/8.png" tvg-country="RU" group-title="Россия | Кино и сериалы",Смотрим: Честный детектив
 https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-01.smil/playlist.m3u8
 
 # --- РОССИЯ: БЕСПЛАТНЫЕ КИНОКАНАЛЫ СМОТРИМ ---
@@ -88,10 +88,11 @@ https://stream.smotrim.ru/hls3/fasttv01/playlist_3.m3u8
 https://stream.smotrim.ru/hls3/fasttv02/playlist_3.m3u8
 #EXTINF:-1 tvg-id="fasttv-holiday" tvg-country="RU" group-title="Россия | Кино и сериалы",100% Праздник
 https://stream.smotrim.ru/hls3/fasttv04/playlist_3.m3u8
-
 # --- РОССИЯ: ДОПОЛНИТЕЛЬНЫЕ БЕСПЛАТНЫЕ КИНОКАНАЛЫ ---
-# Потоки 100% от Смотрим; доступность вещания зависит от региона и вещателя.
-#EXTINF:-1 tvg-id="fasttv-gorkogo" tvg-country="RU" group-title="Россия | Кино и сериалы",100% Горького
+# Открытые тематические эфиры платформы Смотрим.
+#EXTINF:-1 tvg-id="Smotrim100Gorkogo.ru@SD" tvg-logo="https://cdn.smotrim.ru/photobank/prod/large/156/126/56.jpg" tvg-country="RU" group-title="Россия | Кино и сериалы",Смотрим: 100% Горького
 https://stream.smotrim.ru/hls2/fasttv07/playlist_3.m3u8
-#EXTINF:-1 tvg-id="fasttv-k1" tvg-country="RU" group-title="Россия | Кино и сериалы",100% К1
+#EXTINF:-1 tvg-id="Smotrim100k1.ru@SD" tvg-logo="https://cdn.smotrim.ru/photobank/prod/large/156/263/96.jpg" tvg-country="RU" group-title="Россия | Кино и сериалы",Смотрим: 100% К одному
 https://stream.smotrim.ru/hls2/fasttv08/playlist_2.m3u8
+#EXTINF:-1 tvg-id="Smotrim100Fakty.ru@SD" tvg-logo="https://i.imgur.com/dB3cJzO.png" tvg-country="RU" group-title="Россия | Кино и сериалы",Смотрим: 100% Факты
+https://stream.smotrim.ru/hls2/fasttv06/playlist_3.m3u8
