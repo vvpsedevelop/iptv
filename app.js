@@ -129,7 +129,7 @@ function streamKey(item) {
 function getDirectory() {
   const map = new Map();
   for (const item of state.catalogue) {
-    const channel = {...item, streams: [], logo: state.logos.get(item.id) || "", source: "catalogue"};
+    const channel = {...item, streams: [], logo: state.logos.get(item.id)?.url || "", source: "catalogue"};
     map.set(item.id.toLowerCase(), channel);
   }
   for (const entry of state.imported) {
@@ -248,15 +248,30 @@ async function loadCatalogue() {
       const old = combined.get(key);
       combined.set(key, old ? {...old,...channel,website:channel.website || old.website} : channel);
     }
-    state.catalogue = [...combined.values()];
+    const deduplicated = new Map();
+    for (const channel of combined.values()) {
+      const key = channel.country + ":" + normalize(displayName(channel));
+      const old = deduplicated.get(key);
+      if (!old) deduplicated.set(key, channel);
+      else {
+        const oldName = /[А-ЯЁа-яё]/.test(old.name || "") ? old.name : "";
+        const currentName = /[А-ЯЁа-яё]/.test(channel.name || "") ? channel.name : "";
+        deduplicated.set(key, {
+          ...old, ...channel,
+          name: oldName || currentName || channel.name || old.name,
+          alt_names: [...new Set([...(old.alt_names || []), ...(channel.alt_names || []), ...(oldName && oldName !== channel.name ? [oldName] : [])])],
+          website: channel.website || old.website
+        });
+      }
+    }
+    state.catalogue = [...deduplicated.values()];
     if (logosResponse.ok) {
       const logos = await logosResponse.json();
       for (const logo of logos) {
         if (!logo.channel || !logo.url || !validWebUrl(logo.url)) continue;
         const current = state.logos.get(logo.channel);
-        if (!current || (logo.in_use && !current.inUse)) {
-          state.logos.set(logo.channel, logo.url);
-        }
+        const score = (logo.in_use ? 100 : 0) + ((logo.tags || []).includes("horizontal") ? 8 : 0) + Math.min(10, Number(logo.width || 0) / 500);
+        if (!current || score > current.score) state.logos.set(logo.channel, {url: logo.url, score});
       }
     }
     state.isCatalogLoaded = true;
@@ -420,8 +435,8 @@ function formatTime(time) {
   return new Intl.DateTimeFormat("ru-RU",{hour:"2-digit",minute:"2-digit"}).format(new Date(time));
 }
 function renderProgram(channel, status = "") {
-  const id = channel?.id ? String(channel.id) : "";
-  const list = state.epgPrograms.get(id) || [];
+  const ids = [...new Set([String(channel?.id || ""), ...(channel?.streams || []).map(stream => String(stream.tvgId || ""))].filter(Boolean))];
+  const list = ids.map(id => state.epgPrograms.get(id)).find(Boolean) || [];
   const now = Date.now();
   const current = list.find(p=>p.start <= now && p.end > now);
   const next = list.find(p=>p.start >= (current ? current.end : now));
@@ -477,7 +492,7 @@ async function fetchEpgUrl(url) {
 }
 async function loadEpgForChannel(channel) {
   if (!channel) return;
-  const tvgId = String(channel.id || "");
+  const tvgIds = [...new Set([String(channel.id || ""), ...(channel.streams || []).map(stream => String(stream.tvgId || ""))].filter(Boolean))];
   if (state.activeEpgUrl) {
     try {
       state.epgPrograms = await fetchEpgUrl(state.activeEpgUrl);
@@ -490,7 +505,8 @@ async function loadEpgForChannel(channel) {
   }
   renderProgram(channel,"Ищем общедоступный источник телепрограммы…");
   await loadGuideIndex();
-  const url = state.guideIndex.get(tvgId);
+  const guideId = tvgIds.find(id => state.guideIndex.has(id));
+  const url = guideId ? state.guideIndex.get(guideId) : "";
   if (!url) {
     renderProgram(channel,"Для этого канала не найден общедоступный XMLTV-источник. Подключите EPG своего провайдера.");
     return;
