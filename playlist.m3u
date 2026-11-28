@@ -3,7 +3,7 @@
 #EXTINF:-1 tvg-id="ChannelOne.ru@SD" tvg-logo="https://ngrch.github.io/iptv/logos/perviy.png" tvg-country="RU" group-title="Россия | Общие",Первый канал
 https://stream8.cinerama.uz/1214/index.m3u8
 #EXTINF:-1 tvg-id="Russia1.ru@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/11-%D0%B9_%D0%BB%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F-1.svg/512px-11-%D0%B9_%D0%BB%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F-1.svg.png" tvg-country="RU" group-title="Россия | Общие",Россия 1
-https://stream8.cinerama.uz/1020/index.m3u8
+https://live.smotrim.ru/vgtrk/0/russia1-hd/index.m3u8
 #EXTINF:-1 tvg-id="RussiaK.ru@SD" tvg-logo="https://ngrch.github.io/iptv/logos/rossiya_k.png" tvg-country="RU" group-title="Россия | Общие",Россия Культура
 https://stream8.cinerama.uz/1048/index.m3u8
 #EXTINF:-1 tvg-id="NTV.ru@SD" tvg-logo="https://i.imgur.com/9r1BKzK.png" tvg-country="RU" group-title="Россия | Общие",НТВ
