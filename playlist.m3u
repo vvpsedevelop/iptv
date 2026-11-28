@@ -1,11 +1,11 @@
 #EXTM3U url-tvg="https://iptvx.one/EPG_LITE"
 # --- РОССИЯ: ОСНОВНЫЕ ---
 #EXTINF:-1 tvg-id="ChannelOne.ru@SD" tvg-logo="https://ngrch.github.io/iptv/logos/perviy.png" tvg-country="RU" group-title="Россия | Общие",Первый канал
-https://stream8.cinerama.uz/1214/index.m3u8
+http://switch.tv.kvant-telecom.ru/1kanal/index.m3u8
 #EXTINF:-1 tvg-id="Russia1.ru@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/11-%D0%B9_%D0%BB%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F-1.svg/512px-11-%D0%B9_%D0%BB%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F-1.svg.png" tvg-country="RU" group-title="Россия | Общие",Россия 1
 https://live.smotrim.ru/vgtrk/0/russia1-hd/index.m3u8
 #EXTINF:-1 tvg-id="RussiaK.ru@SD" tvg-logo="https://ngrch.github.io/iptv/logos/rossiya_k.png" tvg-country="RU" group-title="Россия | Общие",Россия Культура
-https://stream8.cinerama.uz/1048/index.m3u8
+http://switch.tv.kvant-telecom.ru/russiak/index.m3u8
 #EXTINF:-1 tvg-id="NTV.ru@SD" tvg-logo="https://i.imgur.com/9r1BKzK.png" tvg-country="RU" group-title="Россия | Общие",НТВ
 http://ott-cdn.ucom.am/s17/index.m3u8
 #EXTINF:-1 tvg-id="TNT.ru@SD" tvg-logo="https://i.imgur.com/1WqIPOB.png" tvg-country="RU" group-title="Россия | Развлечения",ТНТ
@@ -41,7 +41,7 @@ https://wisewatchoott.wiseplayout.com/RT/master.m3u8
 
 # --- РОССИЯ: МУЗЫКА ---
 #EXTINF:-1 tvg-id="MuzTV.ru@SD" tvg-logo="https://i.imgur.com/Ml3qqOF.png" tvg-country="RU" group-title="Россия | Музыка",МУЗ-ТВ
-https://stream8.cinerama.uz/1200/index.m3u8
+http://switch.tv.kvant-telecom.ru/muztv/index.m3u8
 #EXTINF:-1 tvg-id="RUTV.ru@SD" tvg-logo="https://i.postimg.cc/cHV6HC6w/rutv.png" tvg-country="RU" group-title="Россия | Музыка",RU.TV
 https://stream8.cinerama.uz/1202/index.m3u8
 #EXTINF:-1 tvg-id="BRIDGE.ru@SD" tvg-logo="https://ngrch.github.io/iptv/logos/bridge.png" tvg-country="RU" group-title="Россия | Музыка",Bridge TV
@@ -146,13 +146,13 @@ http://176.118.197.101/Evrokino/index.m3u8
 #EXTINF:-1 tvg-id="советское-кино" tvg-logo="https://ngrch.github.io/iptv/logos/sovetskoe_kino.png" tvg-country="RU" group-title="Россия | Кино и сериалы",Советское кино
 http://stitch.teletarget.ru/vintera/sovietmovie/index.m3u8
 #EXTINF:-1 tvg-id="kinoseria" tvg-logo="https://ngrch.github.io/iptv/logos/kinoseria.png" tvg-country="RU" group-title="Россия | Кино и сериалы",Киносерия
-https://stream8.cinerama.uz/1235/index.m3u8
+http://switch.tv.kvant-telecom.ru/kinoseriya_HD/index.m3u8
 #EXTINF:-1 tvg-id="ntv-xit" tvg-logo="https://ngrch.github.io/iptv/logos/ntv_hit.png" tvg-country="RU" group-title="Россия | Кино и сериалы",НТВ Хит
 https://cdn.ntv.ru/th_hit/index.m3u8
 #EXTINF:-1 tvg-id="дорама" tvg-logo="https://ngrch.github.io/iptv/logos/dorama.png" tvg-country="RU" group-title="Россия | Кино и сериалы",Дорама
 https://stream8.cinerama.uz/1273/index.m3u8
 #EXTINF:-1 tvg-id="телекафе" tvg-logo="https://ngrch.github.io/iptv/logos/telecafe.png" tvg-country="RU" group-title="Россия | Кино и сериалы",Телекафе
-https://stream8.cinerama.uz/1035/index.m3u8
+http://switch.tv.kvant-telecom.ru/telecafe/index.m3u8
 #EXTINF:-1 tvg-id="start-air" tvg-logo="https://i.imgur.com/4bACa7x.png" tvg-country="RU" group-title="Россия | Кино и сериалы",Start Air
 http://176.118.197.101/START_AIR/index.m3u8
 #EXTINF:-1 tvg-id="нтв-сериал" tvg-logo="https://i.imgur.com/QdVa8tl.png" tvg-country="RU" group-title="Россия | Кино и сериалы",НТВ Сериал
@@ -162,11 +162,11 @@ https://stream.ads.ottera.tv/playlist.m3u8?network_id=4158
 #EXTINF:-1 tvg-id="viasat-history" tvg-logo="https://ngrch.github.io/iptv/logos/viju_history.png" tvg-country="RU" group-title="Россия | Кино и сериалы",Viju History
 https://stream8.cinerama.uz/1046/index.m3u8
 #EXTINF:-1 tvg-id="istoria" tvg-logo="https://ngrch.github.io/iptv/logos/istoriya.png" tvg-country="RU" group-title="Россия | Кино и сериалы",История
-https://stream8.cinerama.uz/1266/index.m3u8
+http://switch.tv.kvant-telecom.ru/istoriya/index.m3u8
 #EXTINF:-1 tvg-id="ретро" tvg-logo="https://ngrch.github.io/iptv/logos/retro.png" tvg-country="RU" group-title="Россия | Кино и сериалы",Ретро
 http://176.118.197.101/Retro/index.m3u8
 #EXTINF:-1 tvg-id="365-дней" tvg-logo="https://i.imgur.com/NfnAiTR.png" tvg-country="RU" group-title="Россия | Кино и сериалы",365 дней
-https://stream8.cinerama.uz/1242/index.m3u8
+http://switch.tv.kvant-telecom.ru/365_dnei_tv/index.m3u8
 #EXTINF:-1 tvg-id="nst" tvg-logo="https://ngrch.github.io/iptv/logos/nst.png" tvg-country="RU" group-title="Россия | Кино и сериалы",НСТ
 http://176.118.197.101/HCT/index.m3u8
 
